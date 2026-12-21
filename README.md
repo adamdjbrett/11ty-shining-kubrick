@@ -58,8 +58,8 @@ Email: <info@adamdjbrett.com>
 + Change Navbar on `navbar area`
 + Update Author on `author area`
 + Activate / Deactivate and setup widget on widget area change show widget `true` or `false`
-+ Featured Post - add tag featured on your article post tags `content/blog/*.md`
-+ Categories - insert on category markdown post `content/blog/*.md`
++ Featured Post - add tag featured on your article post tags `src/blog/*.md`
++ Categories - insert on category markdown post `src/blog/*.md`
 
 
 ### LICENSE
